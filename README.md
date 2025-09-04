@@ -2,7 +2,7 @@ Notes Project Using Spring Boot And React
 ===============================
 
 This is a simple web application that allows users to create and manage their notes. It is built using Spring Boot as the backend and React as the frontend.
-<a href="https://hits.sh/github.com/vivekkakadiya/Notes-using-Spring-Boot"><img alt="Hits" src="https://hits.sh/github.com/vivekkakadiya/Notes-using-Spring-Boot.svg?label=Viewer%20Count&color=355C7D&labelColor=4083e9"/></a>
+<a href="https://github.com/manuraj23/NotesApp.git"><img alt="Hits" src="https://github.com/manuraj23/NotesApp.git"/></a>
 
 Getting Started
 ---------------
@@ -26,8 +26,8 @@ https://user-images.githubusercontent.com/84114759/225833545-56d450a9-723a-4777-
 
     ```bash
 
-    git clone https://github.com/your-username/spring-boot-react-notes.git
-    cd spring-boot-react-notes
+    git clone https://github.com/manuraj23/NotesApp.git
+    cd NotesApp
     ```
 
 2.  Configure the database:
