@@ -9,6 +9,7 @@ Getting Started
 
 ### Prerequisites
 
+
 -   Java 17 or higher
 -   Node.js and npm
 -   MySQL
